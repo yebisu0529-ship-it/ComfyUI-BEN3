@@ -10,6 +10,12 @@ Generated on a CUDA GPU with `ben3_fp16.safetensors`, showing the original CC0 i
 
 Sample inputs (CC0 via Wikimedia Commons): `Furry gray cat (Unsplash).jpg`, `Portrait (Unsplash).jpg`, and `Red vintage car (Unsplash).jpg`.
 
+### Anime character cutout example
+
+![BEN3 Anime Cutout Sample](assets/krea2_anime_samples.png)
+
+Generated with Krea 2 Turbo and `ben3.safetensors` (`FP32`), including direct transparent PNG output ([assets/krea2_anime_cutout_rgba.png](assets/krea2_anime_cutout_rgba.png)).
+
 ## Features
 
 - Loads converted `.safetensors` weights (`ben3.safetensors` and `ben3_fp16.safetensors`) and upstream `ben3.pth` checkpoints.
