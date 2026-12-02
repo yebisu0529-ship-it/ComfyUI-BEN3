@@ -1,7 +1,7 @@
 ---
 license: other
 license_name: mit-and-dinov3
-license_link: DINOV3_LICENSE.md
+license_link: https://huggingface.co/StudioYebisu-ship-it/BEN3-safetensors-ComfyUI/blob/main/DINOV3_LICENSE.md
 base_model:
   - PramaLLC/BEN3
 pipeline_tag: image-segmentation
