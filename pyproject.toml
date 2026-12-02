@@ -1,0 +1,27 @@
+[project]
+name = "comfyui-ben3"
+description = "ComfyUI custom nodes for BEN3 (Background Erase Network 3) with safetensors support"
+version = "0.1.0"
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "transformers>=4.56.0",
+    "safetensors>=0.4.0",
+    "huggingface-hub>=0.24.0",
+    "numpy>=1.24",
+    "Pillow>=9.5",
+    "opencv-python>=4.8",
+]
+
+[project.urls]
+Repository = "https://github.com/yebisu0529-ship-it/ComfyUI-BEN3"
+
+[tool.comfy]
+PublisherId = "yebisu0529-ship-it"
+DisplayName = "ComfyUI-BEN3"
+Icon = ""
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
