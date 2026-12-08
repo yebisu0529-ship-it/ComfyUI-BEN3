@@ -2,6 +2,8 @@
 
 ComfyUI custom nodes for **BEN3: Background Erase Network** supporting `.safetensors` and `.pth` checkpoints.
 
+> **Online Demo:** Test the exact same upstream BEN3 weights directly in your browser on PramaLLC's official ZeroGPU Space: [PramaLLC/BEN3 Space](https://huggingface.co/spaces/PramaLLC/BEN3).
+
 ## Sample outputs
 
 ![BEN3 Cutout Samples](assets/ben3_samples.png)
