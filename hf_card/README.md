@@ -19,6 +19,8 @@ tags:
 
 Converted `.safetensors` weights for the open **BEN3** multi-hypothesis generator originally published at [PramaLLC/BEN3](https://huggingface.co/PramaLLC/BEN3) (source revision `7b3e49e2b12e5ea3fc18ca52a410dc9fe3e9f538`).
 
+> **Online Demo:** Test the exact same upstream BEN3 weights directly in your browser on PramaLLC's official ZeroGPU Space: [PramaLLC/BEN3 Space](https://huggingface.co/spaces/PramaLLC/BEN3).
+
 ## Sample outputs
 
 ![BEN3 Cutout Samples](assets/ben3_samples.png)
